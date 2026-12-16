@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skyfall-windows"
+version = "1.0.0"
+description = "Skyfall — voice + screen agent for Windows. Talk, it clicks."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+skyfall = "skyfall_win.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

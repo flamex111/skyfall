@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/*.exe
+assets/banner.png
+assets/logo.png
+assets/logo-256.png
+assets/skyfall.ico
+.skyfall/
